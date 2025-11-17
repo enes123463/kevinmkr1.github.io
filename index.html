@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>KEVINMKR — Multi Tema Tanıtım Sitesi</title>
+<meta name="description" content="KEVINMKR - FiveM, Portfolio, Discord ve Modifiye tanıtım sitesi. Neon, gamer, cyberpunk ve modern stiller bir arada.">
+<style>
+:root{
+  --bg:#04060a; --panel:rgba(255,255,255,0.03); --accent1:#06b6d4; --accent2:#a78bfa; --neon:#10b981;
+  --glass: rgba(255,255,255,0.03); --muted:#9fb0c8;
+  --glass-2: rgba(255,255,255,0.02);
+}
+*{box-sizing:border-box;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;color:#e6eef8}
+html,body{height:100%;margin:0;background:radial-gradient(1200px 600px at 10% 10%, rgba(96,165,250,0.06), transparent), radial-gradient(900px 400px at 90% 90%, rgba(168,85,247,0.05), transparent), linear-gradient(180deg,#02040a,#071029);-webkit-font-smoothing:antialiased}
+.container{max-width:1100px;margin:28px auto;padding:20px}
+
+/* Header */
+.header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--neon),var(--accent1));display:flex;align-items:center;justify-content:center;font-weight:900;color:#001;font-size:20px;box-shadow:0 6px 24px rgba(16,185,129,0.12);}
+.title{font-weight:800;font-size:18px;letter-spacing:0.6px}
+.nav{display:flex;gap:10px;align-items:center}
+.btn{padding:8px 12px;border-radius:8px;background:transparent;border:1px solid rgba(255,255,255,0.06);cursor:pointer;color:var(--muted);font-weight:600;text-decoration:none}
+.cta{background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#001;border:none;padding:10px 14px;border-radius:10px;font-weight:800;box-shadow:0 10px 30px rgba(99,102,241,0.08)}
+
+/* Hero */
+.hero{margin-top:18px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border-radius:14px;padding:28px;display:grid;grid-template-columns:1fr 380px;gap:20px;align-items:center;border:1px solid rgba(255,255,255,0.03)}
+.hero-left h1{font-size:34px;margin:0 0 8px;line-height:1.03;text-shadow:0 6px 40px rgba(6,182,212,0.06)}
+.neon{display:inline-block;background:linear-gradient(90deg,#34d399,#06b6d4);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:900;font-size:44px}
+.lead{color:var(--muted);margin:8px 0 16px;max-width:540px}
+.pills{display:flex;gap:8px;flex-wrap:wrap}
+.pill{background:var(--glass);padding:8px 10px;border-radius:999px;border:1px solid rgba(255,255,255,0.03);font-weight:700;color:#cfeaf6;font-size:13px}
+
+/* Mockup panel */
+.panel{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));border-radius:12px;padding:16px;border:1px solid rgba(255,255,255,0.03)}
+
+/* Sections */
+.section{margin-top:26px;padding:18px;background:linear-gradient(180deg,transparent,rgba(255,255,255,0.01));border-radius:12px;border:1px solid rgba(255,255,255,0.02)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--glass-2);padding:16px;border-radius:10px;border:1px solid rgba(255,255,255,0.03)}
+
+/* Portfolio & gallery */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.thumb{height:120px;border-radius:8px;background:linear-gradient(135deg,rgba(99,102,241,0.08),rgba(16,185,129,0.06));display:flex;align-items:center;justify-content:center;font-weight:800;color:#cfeaf6}
+
+/* Contact form */
+.form-row{display:flex;gap:10px}
+.input{flex:1;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+.textarea{width:100%;min-height:100px;padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+
+/* Footer */
+.footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px;padding:10px}
+
+/* responsive */
+@media(max-width:920px){.hero{grid-template-columns:1fr;}.grid3{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid3{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.nav{display:none} .header{flex-direction:column;align-items:flex-start}}
+/* small glowing accents */
+.accent-line{height:4px;border-radius:999px;background:linear-gradient(90deg,var(--neon),var(--accent2));margin:12px 0;box-shadow:0 8px 40px rgba(16,185,129,0.12)}
+
+/* fancy neon heading for sections */
+.sec-title{display:flex;align-items:center;gap:12px}
+.sec-title h3{margin:0;font-size:18px;font-weight:800}
+.sec-sub{color:var(--muted);font-size:13px}
+
+/* little icons (css only) */
+.icon{display:inline-block;width:36px;height:36px;border-radius:8px;background:linear-gradient(135deg,rgba(255,255,255,0.02),transparent);display:flex;align-items:center;justify-content:center;margin-right:8px}
+
+/* small utilities */
+.kv{font-weight:800;color:var(--accent1)}
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="brand">
+      <div class="logo">KM</div>
+      <div>
+        <div class="title">KEVINMKR</div>
+        <div style="font-size:12px;color:var(--muted)">FiveM · Portfolio · Discord · Mod / Tuning</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <a class="btn" href="#features">Özellikler</a>
+      <a class="btn" href="#portfolio">Projeler</a>
+      <a class="btn" href="#fivem">FiveM</a>
+      <a class="btn" href="#discord">Discord</a>
+      <a class="btn" href="#contact">İletişim</a>
+      <a class="cta" href="#contact">Teklif Al</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-left">
+      <div class="sec-title"><div class="icon">⚡</div><h3>Çok Temalı Tanıtım</h3></div>
+      <h1><span class="neon">KEVINMKR</span> — Hepsi Bir Arada Web Sitesi</h1>
+      <p class="lead">FiveM sunucusu, kişisel portföy, Discord topluluğu, araç modifiye sunumu ve neon/gamer/cyberpunk stillerinin tümü bu tek sayfada. Mobil uyumlu, hızlı ve doğrudan GitHub Pages ile yayınlanabilir.</p>
+      <div class="pills">
+        <div class="pill">Neon / Fosforlu</div>
+        <div class="pill">Gamer / Koyu Tema</div>
+        <div class="pill">Cyberpunk Etkisi</div>
+        <div class="pill">Minimal / Modern</div>
+        <div class="pill">Modifiye Galeri</div>
+      </div>
+      <div style="margin-top:14px">
+        <a class="cta" href="#portfolio">Projeleri Gör</a>
+        <a class="btn" href="#fivem">Sunucu Detayları</a>
+      </div>
+      <div class="accent-line"></div>
+      <div style="display:flex;gap:12px;align-items:center">
+        <div><strong class="kv">Hızlı Kurulum:</strong> GitHub Pages</div>
+        <div style="margin-left:6px;color:var(--muted)">Repo adı: <code>kullaniciadi.github.io</code></div>
+      </div>
+    </div>
+
+    <aside class="panel">
+      <div style="display:flex;align-items:center;gap:10px">
+        <div style="width:64px;height:64px;border-radius:10px;background:linear-gradient(135deg,var(--accent1),var(--accent2));display:flex;align-items:center;justify-content:center;font-weight:900;color:#001">KM</div>
+        <div>
+          <div style="font-weight:800">KEVINMKR Official</div>
+          <div style="font-size:13px;color:var(--muted)">Multifunctional site • Responsive</div>
+        </div>
+      </div>
+      <div style="margin-top:12px;border-radius:8px;padding:12px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.02)">
+        <div style="font-weight:800">Özelleştirilebilir</div>
+        <div style="color:var(--muted);font-size:13px">Renkler, metinler, içerikler kolayca değişir.</div>
+      </div>
+      <div style="margin-top:12px">
+        <div style="font-weight:800">Hızlı Bağlantılar</div>
+        <ul style="margin:8px 0 0;padding-left:18px;color:var(--muted)">
+          <li>Discord sunucusu</li>
+          <li>Sunucu IP (FiveM)</li>
+          <li>Modifiye Galeri</li>
+        </ul>
+      </div>
+    </aside>
+  </section>
+
+  <section id="features" class="section">
+    <div class="sec-title"><div class="icon">⭐</div><h3>Özellikler</h3></div>
+    <div style="margin-top:12px;color:var(--muted)">Hepsi bir arada: tanıtım, galeri, topluluk ve iletişim formları.</div>
+    <div class="grid3" style="margin-top:12px">
+      <div class="card"><h4>FiveM Desteği</h4><p style="color:var(--muted)">Sunucu IP, kurallar, indirme linkleri ve aktif etkinlikler bölümü.</p></div>
+      <div class="card"><h4>Portfolio</h4><p style="color:var(--muted)">Projeler, görseller, YouTube / Instagram linkleri.</p></div>
+      <div class="card"><h4>Discord Entegrasyon</h4><p style="color:var(--muted)">Topluluk davet linki, bot tanıtımı, roller.</p></div>
+    </div>
+  </section>
+
+  <section id="portfolio" class="section">
+    <div class="sec-title"><div class="icon">📁</div><h3>Projeler & Galeri</h3></div>
+    <div style="margin-top:12px;color:var(--muted)">Modifiye araçlar, sunucu ekran görüntüleri ve videolar için örnek galeriler.</div>
+    <div class="gallery" style="margin-top:12px">
+      <div class="thumb">Mod: Drift Kit</div>
+      <div class="thumb">Sunucu: MRPD</div>
+      <div class="thumb">Araç: Tuned GT</div>
+      <div class="thumb">NUI Menu</div>
+      <div class="thumb">Phone App</div>
+      <div class="thumb">Multichar</div>
+    </div>
+  </section>
+
+  <section id="fivem" class="section">
+    <div class="sec-title"><div class="icon">🚗</div><h3>FiveM Sunucu Detayları</h3></div>
+    <div style="margin-top:10px;color:var(--muted)">
+      <ul>
+        <li><strong>IP:</strong> <em>play.examplefivem.net</em></li>
+        <li><strong>Framework:</strong> QB-Core (Türkçe uyumlu)</li>
+        <li><strong>Özellikler:</strong> Özel garaj, NUI menüler, polis & EMS, telefon</li>
+      </ul>
+    </div>
+    <div style="margin-top:12px" class="card"><strong>Sunucu Hızlı Kurulum:</strong><div style="color:var(--muted);margin-top:6px">Döküman ve destek sağlanır.</div></div>
+  </section>
+
+  <section id="discord" class="section">
+    <div class="sec-title"><div class="icon">💬</div><h3>Discord Topluluğu</h3></div>
+    <div style="margin-top:10px;color:var(--muted)">
+      <p>Topluluk davet: <strong>discord.gg/örnek</strong></p>
+      <p>Sunucu roller, botlar ve etkinlikler listelenir.</p>
+    </div>
+    <div style="margin-top:12px" class="grid3">
+      <div class="card"><h4>Bot Tanıtımı</h4><p style="color:var(--muted)">Örnek komutlar, dashboard linkleri.</p></div>
+      <div class="card"><h4>Etkinlik Takvimi</h4><p style="color:var(--muted)">Haftalık yarışlar, ödüller.</p></div>
+      <div class="card"><h4>Kurallar</h4><p style="color:var(--muted)">Adil oyun & saygı.</p></div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="sec-title"><div class="icon">✉️</div><h3>İletişim & Teklif</h3></div>
+    <div style="margin-top:12px;color:var(--muted)">Teklif almak için formu doldur veya doğrudan iletişim bilgilerini kullan.</div>
+    <form onsubmit="event.preventDefault(); alert('Mesaj gönderildi (simülasyon). Bizimle iletişime geçtiğiniz için teşekkürler!');">
+      <div class="form-row" style="margin-top:12px">
+        <input class="input" placeholder="İsim" required>
+        <input class="input" placeholder="Email" type="email" required>
+      </div>
+      <div style="margin-top:10px">
+        <textarea class="textarea" placeholder="Mesajınızı yazın..." required></textarea>
+      </div>
+      <div style="margin-top:10px;display:flex;gap:8px;align-items:center">
+        <button class="cta" type="submit">Gönder</button>
+        <button type="button" class="btn" onclick="copyTemplate()">Sayfa Şablonunu Kopyala</button>
+      </div>
+    </form>
+  </section>
+
+  <footer class="footer">© <span id="year"></span> KEVINMKR • Hazır site — GitHub Pages ile çalışır. Repo'yu <code>kullaniciadi.github.io</code> yapıp index.html koyun.</footer>
+</div>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+function copyTemplate(){
+  navigator.clipboard.writeText(window.location.href).then(()=>{alert('Sayfa bağlantısı panoya kopyalandı')}, ()=>{alert('Kopyalama başarısız')})
+}
+</script>
+</body>
+</html>
